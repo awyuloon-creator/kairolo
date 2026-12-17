@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt – Kairolo</title>
+<style>
+  :root { --brand: #C2526B; --ink: #2A1E22; --muted: #6E5C61; --bg: #FBF7F2; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
+  header { background: var(--brand); color: #fff; padding: 20px 24px; }
+  header b { font-size: 22px; letter-spacing: .3px; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 8px; }
+  nav a { color: #FBE4E9; text-decoration: none; font-size: 15px; }
+  nav a:hover, nav a:focus { text-decoration: underline; color: #fff; }
+  main { max-width: 720px; margin: 0 auto; padding: 28px 24px 64px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 32px 0 6px; color: var(--brand); }
+  ol li { margin-bottom: 6px; }
+  mark { background: #FCE7A8; padding: 0 2px; border-radius: 3px; }
+  .note { color: var(--muted); font-size: 15px; }
+  a { color: var(--brand); }
+  label { display: block; font-weight: 600; margin: 18px 0 6px; }
+  input, textarea { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid #CDBFC3; border-radius: 10px; background: #fff; color: var(--ink); }
+  input:focus, textarea:focus, button:focus { outline: 3px solid #E9B3C0; outline-offset: 1px; }
+  button { margin-top: 18px; font: inherit; font-weight: 600; color: #fff; background: var(--brand); border: 0; border-radius: 10px; padding: 12px 22px; cursor: pointer; }
+  button:disabled { opacity: .6; }
+  .hp { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+<header><b>Kairolo</b><nav><a href="datenschutz.html">Datenschutz</a><a href="konto-loeschen.html">Konto löschen</a><a href="impressum.html">Impressum</a><a href="kontakt.html">Kontakt</a><a href="privacy.html" lang="en">English</a></nav></header>
+<main>
+<h1>Kontakt</h1>
+<p>Schreib uns über dieses Formular. Wir antworten an die E-Mail-Adresse, die du angibst.</p>
+<form id="contact" novalidate>
+<label for="email">Deine E-Mail-Adresse</label>
+<input id="email" name="email" type="email" autocomplete="email" required maxlength="254">
+<label for="message">Deine Nachricht</label>
+<textarea id="message" name="message" required maxlength="2000" rows="7"></textarea>
+<input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
+<button type="submit">Nachricht senden</button>
+<p id="status" role="status" aria-live="polite"></p>
+</form>
+<p class="note">Wir speichern E-Mail-Adresse und Nachricht nur, um dir zu antworten. Mehr in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+<script>
+document.getElementById('contact').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const f = e.target, s = document.getElementById('status'), b = f.querySelector('button');
+  if (f.website.value) return;
+  if (!f.reportValidity()) return;
+  b.disabled = true; s.textContent = '…';
+  try {
+    const r = await fetch("https://uifbncorethsivbetqlt.supabase.co/rest/v1/contact_messages", {
+      method: 'POST',
+      headers: { apikey: "sb_publishable_q0lKj-1lbpp6JSXLy4n-Pw_DY9w94NW", Authorization: 'Bearer ' + "sb_publishable_q0lKj-1lbpp6JSXLy4n-Pw_DY9w94NW", 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+      body: JSON.stringify({ email: f.email.value.trim(), message: f.message.value.trim(), lang: "de" }),
+    });
+    if (!r.ok) throw new Error(r.status);
+    f.reset(); s.textContent = "Danke! Deine Nachricht ist angekommen. Wir melden uns per E-Mail.";
+  } catch { s.textContent = "Senden hat nicht geklappt. Bitte versuch es später noch einmal oder schreib an chrona.support.service@gmail.com."; }
+  finally { b.disabled = false; }
+});
+</script>
+</main>
+</body>
+</html>
