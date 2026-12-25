@@ -2,39 +2,20 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy – Kalentra</title>
-<style>
-  :root { --brand: #C2526B; --ink: #2A1E22; --muted: #6E5C61; --bg: #FBF7F2; }
-  * { box-sizing: border-box; }
-  body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
-  header { background: var(--brand); color: #fff; padding: 20px 24px; }
-  header b { font-size: 22px; letter-spacing: .3px; }
-  nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 8px; }
-  nav a { color: #FBE4E9; text-decoration: none; font-size: 15px; }
-  nav a:hover, nav a:focus { text-decoration: underline; color: #fff; }
-  main { max-width: 720px; margin: 0 auto; padding: 28px 24px 64px; }
-  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
-  h2 { font-size: 20px; margin: 32px 0 6px; color: var(--brand); }
-  ol li { margin-bottom: 6px; }
-  mark { background: #FCE7A8; padding: 0 2px; border-radius: 3px; }
-  .note { color: var(--muted); font-size: 15px; }
-  a { color: var(--brand); }
-  label { display: block; font-weight: 600; margin: 18px 0 6px; }
-  input, textarea { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid #CDBFC3; border-radius: 10px; background: #fff; color: var(--ink); }
-  input:focus, textarea:focus, button:focus { outline: 3px solid #E9B3C0; outline-offset: 1px; }
-  button { margin-top: 18px; font: inherit; font-weight: 600; color: #fff; background: var(--brand); border: 0; border-radius: 10px; padding: 12px 22px; cursor: pointer; }
-  button:disabled { opacity: .6; }
-  .hp { position: absolute; left: -9999px; }
-</style>
+<link rel="icon" href="bilder/zeichen.svg" type="image/svg+xml">
+<link rel="stylesheet" href="kairolo.css">
+<link rel="stylesheet" href="seiten.css">
 </head>
 <body>
-<header><b>Kalentra</b><nav><a href="privacy.html">Privacy</a><a href="delete-account.html">Delete account</a><a href="imprint.html">Imprint</a><a href="contact.html">Contact</a><a href="datenschutz.html" lang="de">Deutsch</a></nav></header>
-<main>
+<header class="kopf"><div class="huelle"><a class="marke" href="index.html">Kairolo</a><nav><a href="datenschutz.html" hreflang="de" lang="de">Deutsch</a></nav></div></header>
+<main class="huelle text">
 <h1>Privacy policy</h1>
 <h2>Status</h2>
 <p>Draft, not legally reviewed. Passages in <mark>[square brackets]</mark> must be completed or confirmed before Kalentra is published. If the German and English versions differ, the German version applies. <mark>[confirm]</mark></p>
-<p>Version 2026-12-17-entwurf-9</p>
+<p>Version 2026-12-25-entwurf-13</p>
 <h2>Who is responsible?</h2>
 <p>Harry Uloons, Liebknechtstraße 16, 64546 Mörfelden-Walldorf, Germany</p>
 <p>Contact for privacy questions: chrona.support.service@gmail.com <mark>[confirm]</mark></p>
@@ -42,6 +23,7 @@
 <p>Full provider details are in the imprint.</p>
 <h2>What data do we process?</h2>
 <p>Account: your email address and your password. The password is never stored in plain text, only as a hash at the sign-in service.</p>
+<p>Without an account: you can also use Kalentra without an account. Your entries are then stored on your device only and are not sent to our server. The app still uses some services: on Android, Google advertising as soon as you open the “More” page; the purchase service RevenueCat with a random, anonymous ID, if purchases are set up in the app; and, if you scan a product in Premium, Open Food Facts with the barcode number and Google ML Kit. Details follow below. If you delete the app or lose the device, your entries are usually gone. If you create an account or sign in later, your tasks, events, habits and goals reach the server only when you tap “Move to my account”; nutrition and training only if you have given consent in that account.</p>
 <p>Your content: tasks, events, habits with their check-ins, and goals that you enter yourself.</p>
 <p>Health data, only with your explicit consent (Art. 9(2)(a) GDPR): meals with optional calories, and workouts (type, duration, distance if given). Without consent the database does not store them. You can withdraw consent at any time in Settings and delete the entries. After withdrawal no new entries are added. Withdrawal applies to the future; what was stored until then remains lawful until you delete it.</p>
 <p>Technical data: when you sign in, the provider may log the time and IP address for technical reasons. Security events, if logged, are stored without content.</p>
@@ -56,12 +38,18 @@
 <p>Security and abuse prevention (logs): legitimate interest, Art. 6(1)(f) GDPR. <mark>[check]</mark></p>
 <p>An account needs only an email address and a password. Everything else is voluntary.</p>
 <h2>Where is the data stored, and who receives it?</h2>
-<p>Your device holds your sign-in session in the protected storage of Android or iOS (in the web version only in memory) and settings such as language, colour theme and calorie goal. Your own progress entries and notes (“My progress”, “My training”), your strength sets (exercise, muscle group, sets, reps, weight) and the steps counted by the device sensor also stay on this device only, as do, only if you turn on the cycle calendar, the days of your period (health data; they never leave your device, and reminders for them are planned by your device only); they are included in the data export and removed from this device when you delete your account. Analyses such as statistics, training form and the monthly review are calculated on your device.</p>
+<p>Your device holds your sign-in session in the protected storage of Android or iOS (in the web version only in memory) and settings such as language, colour theme and calorie goal. Your own progress entries and notes (“My progress”, “My training”), your strength sets (exercise, muscle group, sets, reps, weight) and the steps counted by the device sensor also stay on this device only, as do, only if you turn on the cycle calendar, the days of your period (health data; they never leave your device, and reminders for them are planned by your device only); they are included in the data export and removed from this device when you delete your account in the app (not when you delete it on the website or by email). Analyses such as statistics, training form and the monthly review are calculated on your device.</p>
+<p>You can sign in on our website with the same account. Your browser then keeps the sign-in and your email address for the open tab only; they are deleted when you close the tab or sign out. If you choose a language there (also through a link that names one), the browser remembers that choice until you clear the site data. On the contact page it is remembered for the open tab only. Both are needed for the site to work and are not used for advertising or analytics. <mark>[check]</mark></p>
 <p>Your content is stored at Supabase (database and sign-in), project region: EU. Supabase acts as a processor; the data processing agreement (Data Processing Addendum) is part of Supabase’s terms. The database and its backups stay in the chosen region; operational data such as logs, and sub-processors, may be outside the EU, covered by EU standard contractual clauses.</p>
 <p>Confirmation and password reset emails are sent through the provider’s email service.</p>
-<p>If you use the contact form on our website, we store your email address, your message and the time at Supabase (EU region), only to reply to you. The legal basis is Art. 6(1)(f) GDPR (our legitimate interest in answering requests), or Art. 6(1)(b) GDPR for questions about a contract. We delete the message once the request is settled, at the latest after 6 months.</p>
-<p>Only if you use “Scan product” in Premium does the app send the barcode number to the open product database Open Food Facts (Open Food Facts Association, France). No photo is sent and nothing is stored; as with any internet request, the service sees your IP address. According to its privacy policy, Open Food Facts keeps access logs with IP addresses for up to 3 years. <mark>[compare with the French original]</mark></p>
-<p>Premium is bought through Google Play. To manage the subscription Kalentra uses RevenueCat (RevenueCat, Inc., USA), which receives a pseudonymous user ID (no email address) and the purchase status. RevenueCat acts as a processor; the data processing agreement is part of its terms.</p>
+<p>If you use the contact form on our website, we store your email address, your message, the language and the time at Supabase (EU region), to reply to you and, for a test request, to explain how to join the test. The legal basis is Art. 6(1)(f) GDPR (our legitimate interest in answering requests), or Art. 6(1)(b) GDPR for questions about a contract. We delete the message once the request is settled, at the latest after 6 months.</p>
+<p>Closed test: if you want to take part, you join our Google Group “Kalentra Tester” yourself (https://groups.google.com/g/kalentra-tester) and then sign up for the test through Google Play (https://play.google.com/apps/testing/de.chrona.alltag). You do not need to send us an email address for this. The group is a Google service; you need a Google account for it, and Google’s privacy policy also applies to the processing there.</p>
+<p>Who sees what in the group: anyone can join. The member list with the email addresses is visible only to the owners and managers of the group, that is, us and people we appoint; other members cannot see it. Only owners and managers can post, and only members can read the conversations. When joining, you can choose at Google whether your Google profile is linked and which display name appears.</p>
+<p>We use this information only to run the test. Legal basis: your consent by joining, Art. 6(1)(a) GDPR.</p>
+<p>Leaving and deletion: you can open the group on groups.google.com at any time and choose “Leave group”. You leave the test itself through the test link above. You can also write to chrona.support.service@gmail.com and we will remove you from the group. What Google itself stores about your account you manage and delete at Google.</p>
+<p>Our website is hosted on GitHub Pages, a service of GitHub (GitHub, Inc., USA; for the EU GitHub also names GitHub B.V., Amsterdam). When you open a page, GitHub logs and stores your IP address for security purposes according to its own documentation, even if you are not signed in to GitHub. We use the service to make the website available (legitimate interest, Art. 6(1)(f) GDPR). Data may reach the USA; GitHub states that it takes part in the EU-U.S. Data Privacy Framework and also uses EU standard contractual clauses. The GitHub Pages documentation does not name a fixed storage period for these logs. <mark>[legal review: role of GitHub, legal basis, retention]</mark></p>
+<p>Only if you use “Scan product” in Premium does the app send the barcode number to the open product database Open Food Facts (Open Food Facts Association, France). No photo is sent and nothing is stored; as with any internet request, the service sees your IP address. To read the barcode with the camera the app uses Google ML Kit. Recognition runs on your device; according to Google, it receives technical data about the device and the app, an installation identifier and performance and error figures for diagnostics and usage analytics. According to its privacy policy, Open Food Facts keeps access logs with IP addresses for up to 3 years. <mark>[compare with the French original]</mark></p>
+<p>Premium is bought through Google Play. To manage the subscription Kalentra uses RevenueCat (RevenueCat, Inc., USA), which receives a pseudonymous user ID (no email address) and the purchase status. The service starts with the app, so also without a purchase. <mark>[check: legal basis for users who do not buy]</mark> Without an account the app passes no account ID; a random, anonymous ID is used instead. If you sign in later, the app signs in to the service with your account ID. RevenueCat acts as a processor; the data processing agreement is part of its terms.</p>
 <p>Free users may see ads on Android (Google AdMob). Where required by law, Google first asks for permission in a consent form; the ads are not personalised. Technical device data, the IP address and the device’s advertising ID may reach Google. Premium removes the ads. <mark>[legal check]</mark></p>
 <p>If you sign in with Google, Kalentra receives your email address from Google; your name and profile picture may also be stored at the sign-in service. Google learns that you sign in to Kalentra. <mark>[legal check]</mark></p>
 <p>Authorities receive data only where we are legally required to share it.</p>
@@ -74,16 +62,24 @@
 <h2>Automated decisions</h2>
 <p>There are no automated decisions and no profiling within the meaning of Art. 22 GDPR. Values such as training form or the monthly review are only hints for you and have no effect on your account.</p>
 <h2>How long do we keep data?</h2>
-<p>Until you delete your account. Then the account and all your content are deleted. Security events, if any, remain only in anonymised form (without reference to you). On the current plan Supabase makes no automatic backups. <mark>[if moving to a paid plan: backups up to 7 days, state it here]</mark></p>
+<p>Without an account your entries stay on your device until you delete them, choose “Delete everything on this device” in Settings or uninstall the app. With an account we keep your data until you delete your account. Then the account and all your content are deleted. Security events, if any, remain only in anonymised form (without reference to you). On the current plan Supabase makes no automatic backups. <mark>[if moving to a paid plan: backups up to 7 days, state it here]</mark></p>
 <p>Purchase records for Premium are kept by Google Play and, where the law requires it, by us. <mark>[check retention periods]</mark></p>
 <h2>Minimum age</h2>
 <p>Kalentra is intended for adults aged 18 and over, as stated on Google Play.</p>
 <h2>Your rights</h2>
 <p>Access, rectification, erasure, restriction, data portability and objection (Art. 15 to 21 GDPR). You can withdraw any consent you have given at any time.</p>
-<p>In the app: Settings &gt; “Export my data” and “Delete account permanently”. For anything else, an email to the address above is enough.</p>
+<p>In the app: Settings &gt; “Export my data” and “Delete account permanently” (without an account: “Delete everything on this device”). For anything else, an email to the address above is enough.</p>
 <p>You can complain to a data protection supervisory authority. The competent authority is the Hessian Commissioner for Data Protection and Freedom of Information, Gustav-Stresemann-Ring 1, 65189 Wiesbaden, Germany, datenschutz.hessen.de.</p>
 <h2>Changes</h2>
 <p>If this policy changes significantly, we will point it out in the app. New purposes for health data require new consent. <mark>[confirm procedure]</mark></p>
 </main>
+<footer class="fuss"><div class="huelle">
+<span>Kairolo</span>
+<a href="contact.html" hreflang="en">Help</a>
+<a href="privacy.html" hreflang="en">Privacy</a>
+<a href="delete-account.html" hreflang="en">Delete account</a>
+<a href="terms.html" hreflang="en">Terms of use</a>
+<a href="imprint.html" hreflang="en">Imprint</a>
+</div></footer>
 </body>
 </html>

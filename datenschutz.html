@@ -2,39 +2,20 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Datenschutzerklärung – Kalentra</title>
-<style>
-  :root { --brand: #C2526B; --ink: #2A1E22; --muted: #6E5C61; --bg: #FBF7F2; }
-  * { box-sizing: border-box; }
-  body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
-  header { background: var(--brand); color: #fff; padding: 20px 24px; }
-  header b { font-size: 22px; letter-spacing: .3px; }
-  nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 8px; }
-  nav a { color: #FBE4E9; text-decoration: none; font-size: 15px; }
-  nav a:hover, nav a:focus { text-decoration: underline; color: #fff; }
-  main { max-width: 720px; margin: 0 auto; padding: 28px 24px 64px; }
-  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
-  h2 { font-size: 20px; margin: 32px 0 6px; color: var(--brand); }
-  ol li { margin-bottom: 6px; }
-  mark { background: #FCE7A8; padding: 0 2px; border-radius: 3px; }
-  .note { color: var(--muted); font-size: 15px; }
-  a { color: var(--brand); }
-  label { display: block; font-weight: 600; margin: 18px 0 6px; }
-  input, textarea { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid #CDBFC3; border-radius: 10px; background: #fff; color: var(--ink); }
-  input:focus, textarea:focus, button:focus { outline: 3px solid #E9B3C0; outline-offset: 1px; }
-  button { margin-top: 18px; font: inherit; font-weight: 600; color: #fff; background: var(--brand); border: 0; border-radius: 10px; padding: 12px 22px; cursor: pointer; }
-  button:disabled { opacity: .6; }
-  .hp { position: absolute; left: -9999px; }
-</style>
+<link rel="icon" href="bilder/zeichen.svg" type="image/svg+xml">
+<link rel="stylesheet" href="kairolo.css">
+<link rel="stylesheet" href="seiten.css">
 </head>
 <body>
-<header><b>Kalentra</b><nav><a href="datenschutz.html">Datenschutz</a><a href="konto-loeschen.html">Konto löschen</a><a href="impressum.html">Impressum</a><a href="kontakt.html">Kontakt</a><a href="privacy.html" lang="en">English</a></nav></header>
-<main>
+<header class="kopf"><div class="huelle"><a class="marke" href="index.html">Kairolo</a><nav><a href="privacy.html" hreflang="en" lang="en">English</a></nav></div></header>
+<main class="huelle text">
 <h1>Datenschutzerklärung</h1>
 <h2>Status</h2>
 <p>Entwurf, nicht rechtlich geprüft. Stellen in <mark>[eckigen Klammern]</mark> sind noch auszufüllen oder zu bestätigen, bevor Kalentra veröffentlicht wird.</p>
-<p>Version 2026-12-17-entwurf-9</p>
+<p>Version 2026-12-25-entwurf-13</p>
 <h2>Wer ist verantwortlich?</h2>
 <p>Harry Uloons, Liebknechtstraße 16, 64546 Mörfelden-Walldorf, Deutschland</p>
 <p>Kontakt für Datenschutzfragen: chrona.support.service@gmail.com <mark>[bestätigen]</mark></p>
@@ -42,6 +23,7 @@
 <p>Die vollständigen Anbieterangaben stehen im Impressum.</p>
 <h2>Welche Daten verarbeiten wir?</h2>
 <p>Konto: deine E-Mail-Adresse und dein Passwort. Das Passwort wird nie im Klartext gespeichert, sondern nur als Hash beim Anmeldedienst.</p>
+<p>Ohne Konto: Du kannst Kalentra auch ohne Konto nutzen. Dann werden deine Einträge nur auf deinem Gerät gespeichert und nicht an unseren Server übertragen. Einzelne Dienste nimmt die App trotzdem in Anspruch: auf Android die Werbung von Google, sobald du die Seite „Mehr“ öffnest; den Kaufdienst RevenueCat mit einer zufälligen, anonymen Kennung, sofern Käufe in der App eingerichtet sind; und, wenn du in Premium ein Produkt scannst, Open Food Facts mit der Nummer des Strichcodes und Google ML Kit. Näheres steht weiter unten. Löschst du die App oder verlierst du das Gerät, sind deine Einträge in der Regel weg. Legst du später ein Konto an oder meldest du dich an, kommen deine Aufgaben, Termine, Gewohnheiten und Ziele erst auf den Server, wenn du auf „Ins Konto übernehmen“ tippst; Ernährung und Training nur, wenn du in diesem Konto dafür eingewilligt hast.</p>
 <p>Deine Inhalte: Aufgaben, Termine, Gewohnheiten samt Haken und Ziele, die du selbst einträgst.</p>
 <p>Gesundheitsdaten, nur mit deiner ausdrücklichen Einwilligung (Art. 9 Abs. 2 lit. a DSGVO): Mahlzeiten mit optionalen Kalorien und Trainingseinheiten (Art, Dauer, ggf. Strecke). Ohne Einwilligung speichert die Datenbank sie nicht. Du kannst jederzeit in den Einstellungen widerrufen und die Einträge löschen. Nach einem Widerruf kommen keine neuen Einträge hinzu. Der Widerruf gilt für die Zukunft; was bis dahin gespeichert wurde, bleibt rechtmäßig, bis du es löschst.</p>
 <p>Technische Daten: Beim Anmelden kann der Anbieter technisch bedingt Zeitpunkt und IP-Adresse protokollieren. Sicherheitsereignisse werden, falls sie protokolliert werden, ohne Inhalte gespeichert.</p>
@@ -56,12 +38,18 @@
 <p>Für Sicherheit und Missbrauchsabwehr (Protokolle): berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO. <mark>[prüfen]</mark></p>
 <p>Für ein Konto brauchst du nur eine E-Mail-Adresse und ein Passwort. Alles andere ist freiwillig.</p>
 <h2>Wo liegen die Daten, wer bekommt sie?</h2>
-<p>Auf deinem Gerät liegen die Anmeldung (Sitzung) im geschützten Speicher von Android bzw. iOS (in der Web-Version nur im Arbeitsspeicher) sowie Einstellungen wie Sprache, Farbwahl und Kalorienziel. Auch deine selbst eingetragenen Fortschritte und Notizen („Mein Fortschritt“, „Mein Training“) bleiben nur auf diesem Gerät, ebenso deine Kraftsätze (Übung, Muskelgruppe, Sätze, Wiederholungen, Gewicht) und deine vom Gerätesensor gezählten Schritte sowie, nur wenn du den Zyklus-Kalender einschaltest, die Tage deiner Periode (Gesundheitsdaten; sie verlassen dein Gerät nie, auch Erinnerungen dazu plant nur dein Gerät); sie sind im Datenexport enthalten und werden beim Löschen des Kontos auf diesem Gerät entfernt. Auswertungen wie Statistik, Trainingsform und Monatsauswertung berechnet die App auf deinem Gerät.</p>
+<p>Auf deinem Gerät liegen die Anmeldung (Sitzung) im geschützten Speicher von Android bzw. iOS (in der Web-Version nur im Arbeitsspeicher) sowie Einstellungen wie Sprache, Farbwahl und Kalorienziel. Auch deine selbst eingetragenen Fortschritte und Notizen („Mein Fortschritt“, „Mein Training“) bleiben nur auf diesem Gerät, ebenso deine Kraftsätze (Übung, Muskelgruppe, Sätze, Wiederholungen, Gewicht) und deine vom Gerätesensor gezählten Schritte sowie, nur wenn du den Zyklus-Kalender einschaltest, die Tage deiner Periode (Gesundheitsdaten; sie verlassen dein Gerät nie, auch Erinnerungen dazu plant nur dein Gerät); sie sind im Datenexport enthalten und werden beim Löschen des Kontos in der App auf diesem Gerät entfernt (nicht, wenn du das Konto über die Webseite oder per E-Mail löschst). Auswertungen wie Statistik, Trainingsform und Monatsauswertung berechnet die App auf deinem Gerät.</p>
+<p>Auf unserer Webseite kannst du dich mit demselben Konto anmelden. Dein Browser speichert die Anmeldung und deine E-Mail-Adresse dann nur für den offenen Tab; beim Schließen des Tabs oder beim Abmelden werden sie gelöscht. Wählst du dort eine Sprache (auch über einen Link mit Sprachangabe), merkt sich der Browser diese Auswahl, bis du die Website-Daten löschst. Auf der Kontaktseite merkt er sie sich nur für den offenen Tab. Beides ist für die Funktion nötig und dient nicht der Werbung oder Auswertung. <mark>[prüfen]</mark></p>
 <p>Deine Inhalte liegen bei Supabase (Datenbank und Anmeldung), Projektregion: EU. Supabase handelt als Auftragsverarbeiter; der Auftragsverarbeitungsvertrag (Data Processing Addendum) ist Teil der Nutzungsbedingungen von Supabase. Datenbank und Sicherungskopien liegen in der gewählten Region; Betriebsdaten wie Protokolle und Unterauftragnehmer können außerhalb der EU liegen, dafür gelten EU-Standardvertragsklauseln.</p>
 <p>Bestätigungs- und Passwort-Reset-Mails werden über den Maildienst des Anbieters versendet.</p>
-<p>Wenn du das Kontaktformular auf unserer Webseite nutzt, speichern wir deine E-Mail-Adresse, deine Nachricht und den Zeitpunkt bei Supabase (Region EU), nur um dir zu antworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (unser berechtigtes Interesse, Anfragen zu beantworten), bei Fragen zu einem Vertrag Art. 6 Abs. 1 lit. b DSGVO. Wir löschen die Nachricht, sobald die Anfrage erledigt ist, spätestens nach 6 Monaten.</p>
-<p>Nur wenn du in Premium „Produkt scannen“ nutzt, sendet die App die Nummer des Strichcodes an die offene Produktdatenbank Open Food Facts (Open Food Facts Association, Frankreich). Es wird kein Foto übertragen und nichts gespeichert; wie bei jeder Internetanfrage sieht der Dienst deine IP-Adresse. Laut seiner Datenschutzerklärung speichert Open Food Facts Zugriffsprotokolle mit IP-Adresse bis zu 3 Jahre. <mark>[mit der französischen Originalfassung abgleichen]</mark></p>
-<p>Für Premium läuft der Kauf über Google Play. Zur Verwaltung des Abos nutzt Kalentra den Dienst RevenueCat (RevenueCat, Inc., USA); dorthin gehen eine pseudonyme Nutzer-Kennung (keine E-Mail-Adresse) und der Kaufstatus. RevenueCat handelt als Auftragsverarbeiter; der Auftragsverarbeitungsvertrag ist Teil seiner Nutzungsbedingungen.</p>
+<p>Wenn du das Kontaktformular auf unserer Webseite nutzt, speichern wir deine E-Mail-Adresse, deine Nachricht, die Sprache und den Zeitpunkt bei Supabase (Region EU), um dir zu antworten und, bei einer Testanfrage, um dir den Weg zum Test zu erklären. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (unser berechtigtes Interesse, Anfragen zu beantworten), bei Fragen zu einem Vertrag Art. 6 Abs. 1 lit. b DSGVO. Wir löschen die Nachricht, sobald die Anfrage erledigt ist, spätestens nach 6 Monaten.</p>
+<p>Geschlossener Test: Wenn du mitmachen willst, trittst du selbst unserer Google-Gruppe „Kalentra Tester“ bei (https://groups.google.com/g/kalentra-tester) und meldest dich danach über Google Play für den Test an (https://play.google.com/apps/testing/de.chrona.alltag). Du musst uns dafür keine E-Mail-Adresse schicken. Die Gruppe ist ein Dienst von Google; dafür brauchst du ein Google-Konto, und für die Verarbeitung dort gilt zusätzlich die Datenschutzerklärung von Google.</p>
+<p>Wer sieht was in der Gruppe: Beitreten kann jeder. Die Mitgliederliste mit den E-Mail-Adressen sehen nur die Inhaber und Manager der Gruppe, also wir und von uns benannte Personen; andere Mitglieder sehen sie nicht. Schreiben können nur Inhaber und Manager, die Unterhaltungen lesen können nur Mitglieder. Beim Beitreten kannst du bei Google wählen, ob dein Google-Profil verknüpft wird und welcher Anzeigename erscheint.</p>
+<p>Wir nutzen diese Angaben nur, um den Test durchzuführen. Rechtsgrundlage: deine Einwilligung durch den Beitritt, Art. 6 Abs. 1 lit. a DSGVO.</p>
+<p>Austreten und löschen lassen: Du kannst die Gruppe jederzeit auf groups.google.com öffnen und „Gruppe verlassen“ wählen. Den Test selbst verlässt du unter dem Testlink oben. Du kannst uns auch an chrona.support.service@gmail.com schreiben, dann entfernen wir dich aus der Gruppe. Was Google selbst zu deinem Konto speichert, verwaltest und löschst du bei Google.</p>
+<p>Unsere Webseite liegt bei GitHub Pages, einem Dienst von GitHub (GitHub, Inc., USA; für die EU nennt GitHub auch die GitHub B.V., Amsterdam). Rufst du eine Seite auf, protokolliert und speichert GitHub laut eigener Dokumentation deine IP-Adresse zu Sicherheitszwecken, auch wenn du nicht bei GitHub angemeldet bist. Wir nutzen den Dienst, um die Seite bereitzustellen (berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO). Dabei können Daten in die USA gelangen; GitHub erklärt, am EU-U.S. Data Privacy Framework teilzunehmen, und nutzt außerdem EU-Standardvertragsklauseln. Eine feste Speicherdauer für diese Protokolle nennt die Dokumentation von GitHub Pages nicht. <mark>[rechtlich prüfen: Rolle von GitHub, Rechtsgrundlage, Speicherdauer]</mark></p>
+<p>Nur wenn du in Premium „Produkt scannen“ nutzt, sendet die App die Nummer des Strichcodes an die offene Produktdatenbank Open Food Facts (Open Food Facts Association, Frankreich). Es wird kein Foto übertragen und nichts gespeichert; wie bei jeder Internetanfrage sieht der Dienst deine IP-Adresse. Zum Lesen des Strichcodes mit der Kamera nutzt die App Google ML Kit. Die Erkennung läuft auf deinem Gerät; Google erhält dabei laut eigenen Angaben technische Daten zu Gerät und App, eine Kennung der Installation und Leistungs- und Fehlerwerte zur Diagnose und Nutzungsanalyse. Laut seiner Datenschutzerklärung speichert Open Food Facts Zugriffsprotokolle mit IP-Adresse bis zu 3 Jahre. <mark>[mit der französischen Originalfassung abgleichen]</mark></p>
+<p>Für Premium läuft der Kauf über Google Play. Zur Verwaltung des Abos nutzt Kalentra den Dienst RevenueCat (RevenueCat, Inc., USA); dorthin gehen eine pseudonyme Nutzer-Kennung (keine E-Mail-Adresse) und der Kaufstatus. Der Dienst startet mit der App, also auch ohne Kauf. <mark>[prüfen: Rechtsgrundlage für Nutzer ohne Kauf]</mark> Ohne Konto übergibt die App keine Konto-Kennung; dann wird eine zufällige, anonyme Kennung verwendet. Meldest du dich später an, meldet die App den Dienst mit der Kennung deines Kontos an. RevenueCat handelt als Auftragsverarbeiter; der Auftragsverarbeitungsvertrag ist Teil seiner Nutzungsbedingungen.</p>
 <p>Kostenlose Nutzer können auf Android Werbung sehen (Google AdMob). Vorher fragt Google, wo gesetzlich nötig, in einem Einwilligungsformular um Erlaubnis; die Werbung ist nicht personalisiert. Dabei können technische Gerätedaten, die IP-Adresse und die Werbe-ID des Geräts zu Google gelangen. Mit Premium entfällt die Werbung. <mark>[rechtlich prüfen]</mark></p>
 <p>Wenn du dich mit Google anmeldest, erhält Kalentra deine E-Mail-Adresse von Google; außerdem können Name und Profilbild beim Anmeldedienst gespeichert werden. Google erfährt dabei, dass du dich bei Kalentra anmeldest. <mark>[rechtlich prüfen]</mark></p>
 <p>Behörden erhalten Daten nur, wenn wir gesetzlich dazu verpflichtet sind.</p>
@@ -74,16 +62,24 @@
 <h2>Automatisierte Entscheidungen</h2>
 <p>Es gibt keine automatisierten Entscheidungen und kein Profiling im Sinne von Art. 22 DSGVO. Werte wie Trainingsform oder Monatsauswertung sind nur Hinweise für dich und haben keine Folgen für dein Konto.</p>
 <h2>Wie lange speichern wir?</h2>
-<p>Bis du dein Konto löschst. Dann werden Konto und alle deine Inhalte gelöscht. Sicherheitsereignisse, falls vorhanden, bleiben nur anonymisiert (ohne Bezug zu dir) bestehen. Im aktuellen Tarif legt Supabase keine automatischen Sicherungskopien an. <mark>[bei Wechsel in einen bezahlten Tarif: Sicherungskopien bis zu 7 Tage, dann hier nennen]</mark></p>
+<p>Ohne Konto bleiben deine Einträge auf deinem Gerät, bis du sie löschst, in den Einstellungen „Alles auf diesem Gerät löschen“ wählst oder die App deinstallierst. Mit Konto speichern wir, bis du dein Konto löschst. Dann werden Konto und alle deine Inhalte gelöscht. Sicherheitsereignisse, falls vorhanden, bleiben nur anonymisiert (ohne Bezug zu dir) bestehen. Im aktuellen Tarif legt Supabase keine automatischen Sicherungskopien an. <mark>[bei Wechsel in einen bezahlten Tarif: Sicherungskopien bis zu 7 Tage, dann hier nennen]</mark></p>
 <p>Kaufbelege für Premium bewahren Google Play und, soweit gesetzlich vorgeschrieben, wir auf. <mark>[Aufbewahrungsfristen prüfen]</mark></p>
 <h2>Mindestalter</h2>
 <p>Kalentra richtet sich an Erwachsene ab 18 Jahren, so ist es auch bei Google Play angegeben.</p>
 <h2>Deine Rechte</h2>
 <p>Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch (Art. 15 bis 21 DSGVO). Eine erteilte Einwilligung kannst du jederzeit widerrufen.</p>
-<p>In der App: Einstellungen &gt; „Meine Daten exportieren“ und „Konto endgültig löschen“. Für alles andere genügt eine E-Mail an die oben genannte Adresse.</p>
+<p>In der App: Einstellungen &gt; „Meine Daten exportieren“ und „Konto endgültig löschen“ (ohne Konto: „Alles auf diesem Gerät löschen“). Für alles andere genügt eine E-Mail an die oben genannte Adresse.</p>
 <p>Du kannst dich bei einer Datenschutz-Aufsichtsbehörde beschweren. Zuständig ist der Hessische Beauftragte für Datenschutz und Informationsfreiheit, Gustav-Stresemann-Ring 1, 65189 Wiesbaden, datenschutz.hessen.de.</p>
 <h2>Änderungen</h2>
 <p>Ändert sich diese Erklärung wesentlich, weisen wir in der App darauf hin. Neue Zwecke für Gesundheitsdaten gibt es nur mit neuer Einwilligung. <mark>[Verfahren bestätigen]</mark></p>
 </main>
+<footer class="fuss"><div class="huelle">
+<span>Kairolo</span>
+<a href="kontakt.html" hreflang="de">Hilfe</a>
+<a href="datenschutz.html" hreflang="de">Datenschutz</a>
+<a href="konto-loeschen.html" hreflang="de">Konto löschen</a>
+<a href="nutzungsbedingungen.html" hreflang="de">Nutzungsbedingungen</a>
+<a href="impressum.html" hreflang="de">Impressum</a>
+</div></footer>
 </body>
 </html>

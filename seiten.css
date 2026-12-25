@@ -1,0 +1,36 @@
+/* Kontakt und Rechtstexte (gebaut von scripts/web/build-legal-pages.mjs). Farben und Grundbausteine kommen aus kairolo.css. */
+.text { max-inline-size: 720px; padding-block: 24px 64px; }
+.text h1 { font-size: clamp(1.75rem, 6vw, 2.75rem); margin-block-end: 12px; hyphens: auto; }
+.text h2 { font-size: 1.375rem; margin-block: 36px 8px; }
+.text :is(p, li) { margin-block-end: 10px; }
+mark { padding: 0 2px; border-radius: 3px; background: #FBE0B8; color: inherit; }
+
+.reach { display: grid; align-items: start; gap: 28px; padding-block: 16px 56px; overflow-wrap: anywhere; }
+.welcome h1 { font-size: clamp(2.25rem, 5vw, 3.5rem); font-weight: 750; }
+.welcome p { margin-block-start: 14px; color: var(--leise); }
+/* Schritte als Tage: der erste ist heute */
+.steps { display: none; gap: 14px; margin: 24px 0 0; padding: 0; list-style: none; }
+.steps li { display: flex; align-items: center; gap: 14px; font-weight: 600; }
+.steps div { min-width: 0; overflow-wrap: anywhere; }
+.steps span { flex: none; display: grid; place-items: center; inline-size: 36px; block-size: 36px; border: 2px solid #8F887A; border-radius: 50%; }
+.steps li:first-child span { border-color: #F5B35C; background: #F5B35C; }
+.is-test .steps { display: grid; }
+.is-test :is(#intro, .reply) { display: none; }
+
+#contact { display: flex; flex-direction: column; min-inline-size: 0; }
+#contact label:first-child { margin-block-start: 0; }
+#contact textarea { resize: vertical; }
+#contact .knopf { margin-block-start: 20px; }
+#contact .notiz { margin-block-start: 16px; }
+.left { margin-block-start: 4px; font-size: .875rem; color: var(--leise); }
+.hp { position: absolute; inline-size: 1px !important; min-block-size: 0 !important; block-size: 1px; padding: 0 !important; overflow: hidden; clip-path: inset(50%); }
+#status:empty { display: none; }
+#status { font-weight: 600; }
+#status:is(.success, .error) { margin-block-start: 16px; padding: 14px 16px; border: 1.5px solid; border-radius: 14px; }
+#status.success { color: var(--gut); }
+.is-test #status.success { margin: 0; padding: 0; border: 0; } /* steht allein in der Karte */
+#status.error { color: var(--gefahr); }
+
+@media (min-width: 860px) {
+  .reach { grid-template-columns: 2fr 3fr; column-gap: 72px; padding-block-start: 48px; }
+}

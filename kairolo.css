@@ -1,0 +1,167 @@
+/* Kairolo: gemeinsames Aussehen aller Seiten. Dazu kommen konto.css (Kontoseite) und seiten.css (Kontakt und Rechtstexte).
+   Kopfzeile: <header class="kopf"><div class="huelle"><a class="marke" href="index.html">Kairolo</a>
+     <nav><a href="konto.html">Anmelden</a></nav> <details class="settings">…</details></div></header> */
+:root {
+  --papier: #F7F4EE; --karte: #FFFFFF; --tinte: #171522; --leise: #5B5866;
+  --akzent: #4338CA; --akzent-tief: #3730A3; --auf-akzent: #FFFFFF;
+  --warm: #9A4A0B; --gut: #166B45; --gefahr: #B3261E; --linie: #E4DED2; --rund: 24px;
+  color-scheme: light;
+}
+*, ::before, ::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { display: flex; flex-direction: column; min-block-size: 100vh; margin: 0; background: var(--papier); color: var(--tinte); font: 1.0625rem/1.55 system-ui, sans-serif; overflow-wrap: break-word; }
+main { flex: 1 0 auto; }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; }
+h1, h2, h3 { line-height: 1.1; letter-spacing: -.03em; text-wrap: balance; }
+:is(h1, h2, h3):lang(ar), :is(h1, h2, h3):lang(hi) { line-height: 1.4; letter-spacing: 0; }
+p { text-wrap: pretty; }
+a { color: var(--akzent); text-underline-offset: .2em; }
+a:hover { color: var(--akzent-tief); }
+/* Diese Seite gibt es nur auf Englisch */
+a[hreflang="en"]:not(:lang(en), :lang(de))::after { content: "(English)"; display: inline-block; margin-inline-start: .35em; font-size: .85em; }
+img, svg { max-inline-size: 100%; block-size: auto; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--akzent); outline-offset: 3px; border-radius: 8px; }
+
+.huelle { inline-size: min(100% - 40px, 1120px); margin-inline: auto; }
+
+.knopf {
+  display: inline-flex; align-items: center; justify-content: center; min-block-size: 52px; padding: 12px 24px;
+  border: 1.5px solid var(--akzent); border-radius: 16px; background: var(--akzent); color: var(--auf-akzent);
+  font: inherit; font-weight: 650; line-height: 1.25; text-align: center; text-decoration: none; cursor: pointer;
+}
+.knopf:hover { background: var(--akzent-tief); border-color: var(--akzent-tief); color: var(--auf-akzent); }
+.knopf.leise { background: transparent; color: var(--akzent); }
+.knopf.leise:hover { background: var(--karte); color: var(--akzent-tief); }
+.knopf:disabled { background: var(--linie); border-color: var(--linie); color: var(--leise); cursor: default; }
+.knopf:focus-visible { border-radius: 16px; }
+
+.karte { background: var(--karte); border: 1px solid var(--linie); border-radius: var(--rund); padding: clamp(20px, 5vw, 40px); }
+
+.felder label { font-weight: 600; margin-block: 16px 6px; }
+.felder :is(input, textarea) { inline-size: 100%; min-block-size: 52px; padding: 10px 14px; border: 1.5px solid var(--leise); border-radius: 14px; background: var(--karte); color: var(--tinte); font: inherit; }
+.felder [aria-invalid] { border-color: var(--gefahr); }
+
+.kopf .huelle { display: flex; flex-wrap: wrap; align-items: center; column-gap: 28px; min-block-size: 76px; }
+.kopf .marke { display: inline-flex; align-items: center; min-block-size: 44px; margin-inline-end: auto; color: var(--tinte); font-size: 1.5rem; font-weight: 750; letter-spacing: -.045em; text-decoration: none; }
+.kopf nav { display: flex; align-items: center; gap: 24px; font-size: 1rem; }
+.kopf nav a { display: inline-flex; align-items: center; min-block-size: 44px; min-inline-size: 44px; font-weight: 600; text-decoration: none; }
+.kopf nav a:hover { text-decoration: underline; }
+
+.settings { position: relative; margin-inline-end: -10px; }
+.settings summary { display: grid; place-items: center; inline-size: 44px; block-size: 44px; border-radius: 50%; cursor: pointer; list-style: none; }
+.settings summary::-webkit-details-marker { display: none; }
+.settings summary:hover, .settings[open] summary { background: var(--linie); }
+.settings summary svg { inline-size: 24px; block-size: 24px; }
+.settings > :not(summary) {
+  position: absolute; z-index: 5; inset-inline-end: 0; inset-block-start: calc(100% + 6px); inline-size: min(240px, 80vw); max-block-size: 65vh; overflow-y: auto; padding: 10px;
+  background: var(--karte); border: 1px solid var(--linie); border-radius: 18px; box-shadow: 0 16px 40px #1715221f;
+}
+.settings h2 { margin: 6px 12px 8px; font-size: 1rem; letter-spacing: 0; }
+.settings :is(a, button) { display: flex; align-items: center; justify-content: space-between; inline-size: 100%; min-block-size: 44px; padding: 8px 12px; border: 0; border-radius: 10px; background: none; color: var(--tinte); font: inherit; text-align: start; text-decoration: none; cursor: pointer; }
+.settings :is(a, button):hover, .settings [aria-current] { background: var(--papier); }
+.settings [aria-current] { font-weight: 700; }
+
+.fuss { border-block-start: 1px solid var(--linie); padding-block: 20px 36px; color: var(--leise); }
+.fuss .huelle { display: flex; flex-wrap: wrap; align-items: center; column-gap: 28px; }
+.fuss span { margin-inline-end: auto; }
+.fuss a { display: inline-flex; flex-wrap: wrap; align-items: center; min-block-size: 44px; min-inline-size: 44px; color: var(--tinte); text-decoration: none; }
+.fuss a:hover { text-decoration: underline; }
+
+@media (max-width: 640px) {
+  .kopf .huelle { min-block-size: 64px; column-gap: 16px; }
+  .fuss span { flex-basis: 100%; }
+  .tasten .knopf { flex: 1 1 auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, ::before, ::after { animation: none !important; transition: none !important; }
+}
+
+/* Startseite */
+main > section { padding-block: clamp(60px, 8vw, 104px); }
+main > section h2 { font-size: clamp(2rem, 4.4vw, 3.25rem); font-weight: 700; }
+main > section h3 { font-size: 1.375rem; font-weight: 680; margin-block-end: 8px; }
+main > section p { max-inline-size: 58ch; }
+.titel { max-inline-size: 46rem; }
+.titel p { margin-block-start: 16px; font-size: 1.1875rem; color: var(--leise); }
+.tasten { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.notiz { font-size: .9375rem; color: var(--leise); }
+
+.auftakt { padding-block: 12px 0; }
+.auftakt h1 { font-size: clamp(2.5rem, 6vw, 4.75rem); font-weight: 750; line-height: 1.03; letter-spacing: -.045em; }
+.auftakt h1:lang(ar), .auftakt h1:lang(hi) { line-height: 1.35; letter-spacing: 0; }
+.auftakt h1:lang(zh) { line-height: 1.2; }
+.auftakt .worte p { margin-block-start: 16px; max-inline-size: 34ch; font-size: clamp(1.125rem, 1.7vw, 1.375rem); color: var(--leise); }
+.auftakt .worte .suche { color: var(--tinte); font-weight: 600; }
+.auftakt .tasten { margin-block: 24px 14px; }
+.auftakt ul { padding: 0; list-style: none; }
+.tag { display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: flex-end; gap: 20px; margin-block-start: 28px; }
+.tag figcaption { max-inline-size: 24ch; padding-block-end: 12px; font-size: .9375rem; color: var(--leise); }
+.tag svg { display: block; flex: none; inline-size: auto; block-size: 160px; }
+.tag .stunden { display: none; } /* bei 160 px nicht lesbar */
+.tag circle { fill: none; stroke-width: 88; }
+.tag .bahn { stroke: #EAE4D8; }
+.tag .vergangen { stroke: #F5B35C; stroke-linecap: round; stroke-dasharray: 0 1; transition: stroke-dasharray 900ms cubic-bezier(.2, .7, .2, 1); }
+.tag .punkt { fill: #F5B35C; }
+.tag .k { fill: var(--tinte); }
+.tag text { fill: var(--leise); font: 600 30px system-ui, sans-serif; text-anchor: middle; }
+.tag .datum { fill: var(--tinte); font-size: 72px; font-weight: 750; letter-spacing: -.04em; }
+
+.kalentra { background: var(--karte); }
+.kalentra .huelle { display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; }
+.kalentra img { display: block; inline-size: 100%; }
+.handy img { max-inline-size: 340px; margin-inline: auto; border: 9px solid var(--tinte); border-radius: 48px; }
+.kalentra article { display: grid; gap: 20px; }
+.kalentra article img { border-radius: var(--rund); }
+.kalentra article p { color: var(--leise); }
+
+.nacht { background: var(--tinte); color: var(--papier); }
+.nacht .titel p, .nacht li p, .nacht .notiz { color: #C9C5D3; }
+.nacht ul { padding: 0; margin-block: 40px; list-style: none; }
+.nacht li { display: grid; grid-template-columns: 56px 1fr; column-gap: 20px; padding-block: 28px; border-block-start: 1px solid #3B3848; }
+.nacht li svg { grid-row: 1 / 3; inline-size: 56px; }
+.nacht li p { grid-column: 2; }
+.nacht a { display: block; inline-size: fit-content; padding-block: 12px; color: var(--papier); }
+.nacht :focus-visible { outline-color: var(--papier); }
+.linie { fill: none; stroke: #8E89A0; stroke-width: 6; }
+.leer { stroke-dasharray: 3 9; }
+.kern { fill: #F5B35C; }
+
+.tage { display: block; inline-size: 100%; margin-block: 32px; }
+[dir=rtl] .tage { transform: scaleX(-1); }
+.tage pattern circle { fill: none; stroke: #8F887A; stroke-width: 2; }
+.test .notiz { flex: 1 1 280px; max-inline-size: 46ch; }
+
+.ein-konto { padding-block-start: 0; }
+.ein-konto .karte { display: grid; gap: 28px; }
+.ein-konto .karte p { margin-block-start: 14px; color: var(--leise); }
+
+@media (max-width: 859px) {
+  .kalentra { padding-block-start: 20px; }
+  .handy { order: -1; } /* das Bild der App so früh wie möglich */
+}
+@media (min-width: 560px) {
+  .kalentra article { grid-template-columns: minmax(0, 320px) 1fr; column-gap: 32px; align-items: center; }
+}
+@media (min-width: 860px) {
+  .auftakt .huelle { display: grid; grid-template-columns: 1fr minmax(0, 520px); column-gap: 56px; align-items: center; }
+  .auftakt .worte { padding-block-end: 48px; }
+  .tag { display: block; position: relative; margin: 0; align-self: end; }
+  .tag svg { inline-size: 100%; block-size: auto; }
+  .tag .stunden { display: inline; }
+  .tag figcaption { position: absolute; right: 0; bottom: 28px; inline-size: 170px; padding: 0; }
+  .kalentra .huelle { grid-template-columns: 360px 1fr; column-gap: 64px; align-items: center; }
+  .kalentra .titel, .kalentra .notiz { grid-column: 1 / -1; }
+  .handy { grid-row: 2 / 4; }
+  .handy img { max-inline-size: 360px; }
+  .nacht li { grid-template-columns: 72px 16rem 1fr; column-gap: 36px; align-items: center; }
+  .nacht li svg { grid-row: auto; inline-size: 72px; }
+  .nacht li h3 { margin: 0; }
+  .nacht li p { grid-column: auto; }
+  .test .huelle { display: grid; grid-template-columns: 1fr 340px; column-gap: 72px; align-items: end; }
+  .tage { grid-row: 2; grid-column: 1 / -1; margin-block: 56px 0; }
+  .tage pattern circle { stroke-width: 1.2; }
+  .ein-konto .karte { grid-template-columns: 1fr auto; column-gap: 56px; align-items: center; }
+  .ein-konto .tasten { flex-direction: column; align-items: stretch; }
+}

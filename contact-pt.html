@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-H+02zkdDdn3enRTAWOSnJXSNFMAGR3CrhnbngI7YF2o='; connect-src https://uifbncorethsivbetqlt.supabase.co; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contato – Kalentra</title>
+<link rel="icon" href="bilder/zeichen.svg" type="image/svg+xml">
+<link rel="stylesheet" href="kairolo.css">
+<link rel="stylesheet" href="seiten.css">
+</head>
+<body>
+<header class="kopf"><div class="huelle"><a class="marke" href="index.html?lang=pt">Kairolo</a><details class="settings">
+  <summary aria-label="Configurações">
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M10.5 2h3l.6 2.4 1.8.8 2.2-1.3 2 2-1.3 2.2.8 1.8 2.4.6v3l-2.4.6-.8 1.8 1.3 2.2-2 2-2.2-1.3-1.8.8-.6 2.4h-3l-.6-2.4-1.8-.8-2.2 1.3-2-2 1.3-2.2-.8-1.8-2.4-.6v-3l2.4-.6.8-1.8-1.3-2.2 2-2 2.2 1.3 1.8-.8Z"/>
+      <circle cx="12" cy="12" r="3.3"/>
+    </svg>
+  </summary>
+  <div class="langs"><h2>Idioma</h2><a href="kontakt.html" hreflang="de" lang="de"><span dir="auto">Deutsch</span></a><a href="contact.html" hreflang="en" lang="en"><span dir="auto">English</span></a><a href="contact-es.html" hreflang="es" lang="es"><span dir="auto">Español</span></a><a href="contact-fr.html" hreflang="fr" lang="fr"><span dir="auto">Français</span></a><a href="contact-pt.html" hreflang="pt" lang="pt" aria-current="page"><span dir="auto">Português</span><span aria-hidden="true">✓</span></a><a href="contact-tr.html" hreflang="tr" lang="tr"><span dir="auto">Türkçe</span></a><a href="contact-ru.html" hreflang="ru" lang="ru"><span dir="auto">Русский</span></a><a href="contact-el.html" hreflang="el" lang="el"><span dir="auto">Ελληνικά</span></a><a href="contact-ar.html" hreflang="ar" lang="ar"><span dir="auto">العربية</span></a><a href="contact-hi.html" hreflang="hi" lang="hi"><span dir="auto">हिन्दी</span></a><a href="contact-zh.html" hreflang="zh" lang="zh"><span dir="auto">中文</span></a></div>
+</details></div></header>
+<main class="huelle">
+
+<div class="reach">
+<section class="welcome">
+<h1>Contato</h1>
+<p id="intro">Escreva para nós por este formulário. Respondemos no e-mail que você informar.</p>
+<p class="reply">Normalmente respondemos em poucos dias.</p>
+<ol class="steps" role="list">
+<li><span aria-hidden="true">1</span><div>Entre no grupo com a conta Google da sua Play Store: <a href="https://groups.google.com/g/kalentra-tester">groups.google.com/g/kalentra-tester</a></div></li>
+<li><span aria-hidden="true">2</span><div>Abra o link de teste e torne-se testador: <a href="https://play.google.com/apps/testing/de.chrona.alltag">play.google.com/apps/testing/de.chrona.alltag</a></div></li>
+<li><span aria-hidden="true">3</span><div>Teste por 14 dias</div></li>
+</ol>
+</section>
+<form id="contact" class="karte felder" novalidate>
+<label for="email">Seu e-mail</label>
+<input id="email" name="email" type="email" autocomplete="email" required maxlength="254" pattern="[^@\s]+@[^@\s]+\.[^@\s]+">
+<label for="message">Sua mensagem</label>
+<textarea id="message" name="message" required maxlength="2000" rows="5" aria-describedby="left"></textarea>
+<p id="left" class="left" aria-live="polite"></p>
+<input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
+<button type="submit" class="knopf">Enviar mensagem</button>
+<p id="status" role="status" aria-live="polite"></p>
+<p class="notiz">Guardamos seu e-mail e sua mensagem apenas para responder a você. Mais na <a href="privacy.html" hreflang="en">política de privacidade</a>.</p>
+</form>
+</div>
+<script>
+const T = {"settings":"Configurações","language":"Idioma","name":"Português","title":"Contato","intro":"Escreva para nós por este formulário. Respondemos no e-mail que você informar.","email":"Seu e-mail","msg":"Sua mensagem","send":"Enviar mensagem","ok":"Obrigado! Sua mensagem chegou. Responderemos por e-mail.","err":"Não foi possível enviar. Tente mais tarde ou escreva para","note":"Guardamos seu e-mail e sua mensagem apenas para responder a você. Mais na","policy":"política de privacidade","left":"Restam {n} caracteres","step1":"Entre no grupo com a conta Google da sua Play Store: groups.google.com/g/kalentra-tester","step2":"Abra o link de teste e torne-se testador: play.google.com/apps/testing/de.chrona.alltag","step3":"Teste por 14 dias","reply":"Normalmente respondemos em poucos dias.","testTitle":"Pedir vaga de teste","testHeading":"Testar o Kalentra","testMessage":"Olá, Kairolo! Quero testar o Kalentra por 14 dias no Android. Podem me enviar os próximos passos?","testEmail":"Seu e-mail","testNote":"Para o teste, você mesmo entra no nosso Grupo do Google. Usamos o e-mail informado aqui apenas para responder a você.","testOk":"Seu pedido chegou e responderemos por e-mail. Você já pode começar: entre no grupo com a conta Google da sua Play Store (groups.google.com/g/kalentra-tester) e depois abra play.google.com/apps/testing/de.chrona.alltag"}, FILES = {"de":"kontakt.html","en":"contact.html","es":"contact-es.html","fr":"contact-fr.html","pt":"contact-pt.html","tr":"contact-tr.html","ru":"contact-ru.html","el":"contact-el.html","ar":"contact-ar.html","hi":"contact-hi.html","zh":"contact-zh.html"}, LANG = "pt";
+const isTestRequest = new URLSearchParams(location.search).get('thema') === 'test';
+// First visit from outside on the de/en entry page: open it in the browser's language if we have it.
+// A direct link to another language (contact-xx.html) is respected.
+const want = (navigator.language || '').slice(0, 2).toLowerCase();
+if ((LANG === 'de' || LANG === 'en') && want !== LANG && FILES[want] && !document.referrer.startsWith(location.origin) && !sessionStorage.getItem('kalentra.lang')) {
+  sessionStorage.setItem('kalentra.lang', want); location.replace(FILES[want] + location.search);
+}
+const settings = document.querySelector('.settings');
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && settings.open) {
+    settings.open = false;
+    settings.querySelector('summary').focus();
+  }
+});
+document.addEventListener('click', (event) => {
+  if (!settings.contains(event.target)) settings.open = false;
+});
+document.querySelectorAll('.langs a').forEach((a) => { a.href += location.search; a.onclick = () => sessionStorage.setItem('kalentra.lang', a.hreflang); });
+const msg = document.getElementById('message'), left = document.getElementById('left');
+if (isTestRequest) {
+  document.title = T.testTitle + ' – Kalentra';
+  document.querySelector('h1').textContent = T.testHeading;
+  document.querySelector('.reach').classList.add('is-test');
+  msg.maxLength = 1979; if (!msg.value.trim()) msg.value = T.testMessage;
+  const form = document.getElementById('contact');
+  form.querySelector('label[for="email"]').textContent = T.testEmail;
+  form.querySelector('button').textContent = T.testTitle;
+  // The contact-only purpose does not apply to tester requests. Keep the privacy link.
+  const info = form.querySelector('.notiz');
+  info.replaceChildren(T.testNote + ' ', info.querySelector('a'));
+  form.querySelector('button').before(info);
+}
+if (!isTestRequest) msg.maxLength = 1995;
+const count = () => { left.textContent = T.left.replace('{n}', msg.maxLength - msg.value.length); };
+msg.addEventListener('input', count); count();
+document.getElementById('contact').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const f = e.target, s = document.getElementById('status'), b = f.querySelector('button');
+  if (f.website.value) return;
+  if (!f.message.value.trim()) f.message.value = ''; // only spaces counts as empty
+  if (!f.reportValidity()) return;
+  b.disabled = true; s.className = ''; s.textContent = '…';
+  try {
+    const r = await fetch("https://uifbncorethsivbetqlt.supabase.co/rest/v1/contact_messages", {
+      method: 'POST',
+      headers: { apikey: "sb_publishable_q0lKj-1lbpp6JSXLy4n-Pw_DY9w94NW", Authorization: 'Bearer ' + "sb_publishable_q0lKj-1lbpp6JSXLy4n-Pw_DY9w94NW", 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+      body: JSON.stringify({ email: f.email.value.trim(), message: "[pt] " + (isTestRequest ? "[Kalentra-Test] " : '') + f.message.value.trim(), lang: "en" }),
+    });
+    if (!r.ok) throw new Error(r.status);
+    f.reset(); count(); s.className = 'success'; s.textContent = isTestRequest ? T.testOk : T.ok;
+    if (isTestRequest) for (const el of f.children) el.hidden = el !== s; // one request is enough, only the answer stays
+    s.scrollIntoView({ block: 'nearest' });
+  } catch { s.className = 'error'; s.textContent = T.err + ' chrona.support.service@gmail.com.'; }
+  finally { b.disabled = false; }
+});
+</script>
+</main>
+<footer class="fuss"><div class="huelle">
+<span>Kairolo</span>
+<a href="contact-pt.html" hreflang="pt">Ajuda</a>
+<a href="privacy.html" hreflang="en">Privacidade</a>
+<a href="delete-account.html" hreflang="en">Excluir conta</a>
+<a href="terms.html" hreflang="en">Termos de uso</a>
+<a href="imprint.html" hreflang="en">Informações legais</a>
+</div></footer>
+</body>
+</html>

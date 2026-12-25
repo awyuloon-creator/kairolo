@@ -1,1 +1,100 @@
-<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=datenschutz.html"><title>Kalentra</title></head><body><a href="datenschutz.html">Kalentra – Datenschutz</a></body></html>
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-t="titel">Kalentra: dein Tag auf einen Blick</title>
+<meta name="description" content="Aufgaben, Gewohnheiten und Termine an einem Ort. Wir suchen Tester für den geschlossenen 14-tägigen Android-Test.">
+<link rel="icon" href="bilder/zeichen.svg" type="image/svg+xml">
+<link rel="stylesheet" href="kairolo.css">
+<script type="module" src="start.js"></script>
+</head>
+<body id="start">
+<header class="kopf"><div class="huelle">
+  <a class="marke" href="index.html">Kairolo</a>
+  <details class="settings"><summary aria-label="Sprache wählen" data-t-label="sprache">
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M10.5 2h3l.6 2.4 1.8.8 2.2-1.3 2 2-1.3 2.2.8 1.8 2.4.6v3l-2.4.6-.8 1.8 1.3 2.2-2 2-2.2-1.3-1.8.8-.6 2.4h-3l-.6-2.4-1.8-.8-2.2 1.3-2-2 1.3-2.2-.8-1.8-2.4-.6v-3l2.4-.6.8-1.8-1.3-2.2 2-2 2.2 1.3 1.8-.8Z"/><circle cx="12" cy="12" r="3.3"/></svg>
+  </summary></details>
+</div></header>
+
+<main>
+<section class="auftakt"><div class="huelle">
+  <div class="worte">
+    <h1 data-t="h1">Kalentra: dein Tag auf einen Blick.</h1>
+    <p><span data-t="intro">Aufgaben, Gewohnheiten und Termine an einem Ort.</span> <span data-t="von">Eine App von Kairolo.</span></p>
+    <p class="suche" data-t="suche">Wir suchen Tester für den geschlossenen 14-tägigen Android-Test.</p>
+    <div class="tasten"><a class="knopf" href="kontakt.html?thema=test" data-seite="test" data-t="testplatz">Testplatz anfragen</a></div>
+    <ul class="notiz"><li data-t="kurz">Android, Google Play, ab 18</li><li data-t="ohneKonto">Für die Anfrage brauchst du kein Kairolo-Konto.</li></ul>
+  </div>
+  <figure class="tag">
+    <figcaption data-t="ring">Der Punkt ist heute. Der Ring zeigt, wie viel vom Tag schon vergangen ist.</figcaption>
+    <svg viewBox="265 -150 850 916" aria-hidden="true">
+      <circle class="bahn" cx="765" cy="205" r="260"/>
+      <circle class="vergangen" cx="765" cy="205" r="260" pathLength="1" transform="rotate(-90 765 205)"/>
+      <g class="stunden"><text x="765" y="-117">0</text><text x="1090" y="215">6</text><text x="765" y="548">12</text><text x="440" y="215">18</text></g>
+      <path class="k" d="M279 255.5Q390 259.5 502 255.5V269.5C456 271.5 448 284 448 333V493.5C490 491 520 462 541 440C560 419 575 401 593 380C615 354 630 332 630 309C630 285 610 270 577 269V255.5Q664 259.5 751 255.5V269C714 279 686 295 654 330C625 363 595 400 557 445L727 710C742 733 758 744 776 751V766Q674 761.5 573 766V751.5C612 749 615 738 607 725L498 549C482 522 470 511 448 510V690C448 738 456 750 502 751.5V766Q390 761.5 279 766V751.5C326 748 333 738 333 690V333C333 284 325 271.5 279 269.5Z"/>
+      <circle class="punkt" cx="765" cy="205" r="74"/>
+      <text class="datum" x="765" y="205" dy=".36em"></text>
+    </svg>
+  </figure>
+</div></section>
+
+<section class="kalentra" id="kalentra"><div class="huelle">
+  <div class="titel">
+    <h2 data-t="appTitel">Kalentra. Alles dreht sich um heute.</h2>
+    <p data-t="appText">Du öffnest die App und siehst, was heute ansteht. Der Rest wartet, bis er dran ist.</p>
+  </div>
+  <figure class="handy"><img src="bilder/heute.webp" data-bild="heute" width="764" height="1600" alt="Übersicht in Kalentra: drei Ringe zeigen 1 von 4 Aufgaben, 2 von 3 Gewohnheiten und 0 von 3 Terminen." data-t-alt="bildHeute"></figure>
+  <article>
+    <img src="bilder/plan.webp" data-bild="plan" width="764" height="790" loading="lazy" alt="Drei Termine eines Tages in Kalentra: Krafttraining, Team-Meeting und Klavierunterricht." data-t-alt="bildPlan">
+    <div><h3 data-t="planTitel">Der Tag in seiner Reihenfolge</h3><p data-t="planText">Termine stehen nach Uhrzeit untereinander. Oben wechselst du den Tag.</p></div>
+  </article>
+  <article>
+    <img src="bilder/gewohnheiten.webp" data-bild="gewohnheiten" width="764" height="790" loading="lazy" alt="Drei Gewohnheiten in Kalentra mit den Haken dieser Woche." data-t-alt="bildGewohnheiten">
+    <div><h3 data-t="gewTitel">Ein Haken, ein Ring</h3><p data-t="gewText">Hake eine Gewohnheit ab, und der Gewohnheiten-Ring auf der Übersicht wächst. Die Woche bleibt dabei im Blick.</p></div>
+  </article>
+  <p class="notiz" data-t="bildNotiz">Echte Bilder aus der App mit Beispieldaten. Kalentra gibt es in 11 Sprachen, hell und dunkel.</p>
+</div></section>
+
+<section class="nacht" id="datenschutz"><div class="huelle">
+  <div class="titel">
+    <h2 data-t="privatTitel">Dein Tag gehört dir.</h2>
+    <p data-t="privatText">Wo deine Daten liegen, soll man in einer Minute verstehen.</p>
+  </div>
+  <ul>
+    <li><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="linie" cx="40" cy="40" r="30"/><circle class="kern" cx="40" cy="40" r="10"/></svg>
+      <h3 data-t="handyTitel">Bleibt auf deinem Handy</h3><p data-t="handyText">Zyklusdaten, Schritte, Kraftsätze und deine Notizen zum Fortschritt verlassen dein Handy nicht, außer du exportierst sie selbst.</p></li>
+    <li><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="linie" cx="40" cy="40" r="30"/><circle class="kern" cx="61.2" cy="18.8" r="10"/></svg>
+      <h3 data-t="kontoTitel">Liegt in deinem Konto</h3><p data-t="kontoText">Aufgaben, Termine, Gewohnheiten und Ziele. Die Datenbank steht in der EU, die Übertragung ist verschlüsselt. Mahlzeiten und Trainings speichern wir erst, wenn du ausdrücklich zustimmst.</p></li>
+    <li><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="linie leer" cx="40" cy="40" r="30"/></svg>
+      <h3 data-t="nieTitel">Gibt es bei uns nicht</h3><p data-t="nieText">Verkauf deiner Daten, Analyse-Dienste, Zugriff auf Standort, Kontakte oder Mikrofon.</p></li>
+  </ul>
+  <p class="notiz"><span data-t="werbung">Die kostenlose Fassung kann Werbung zeigen. Sie ist nicht personalisiert und erscheint nie auf Seiten mit Gesundheitsdaten.</span> <a href="datenschutz.html" data-seite="datenschutz" data-t="erklaerung">Zur Datenschutzerklärung</a></p>
+</div></section>
+
+<section class="test" id="testen"><div class="huelle">
+  <div class="titel">
+    <h2 data-t="testTitel">Zwei Wochen mit Kalentra.</h2>
+    <p data-t="testText">Kalentra ist im geschlossenen Android-Test und noch nicht frei im Play Store. Schreib uns, dann schicken wir dir den Link zum Beitritt. Danach probierst du die App 14 Tage lang aus und sagst uns, wo es hakt.</p>
+  </div>
+  <svg class="tage" viewBox="0 0 416 26" aria-hidden="true"><pattern id="t" width="30" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="11.5"/></pattern><rect width="416" height="26" fill="url(#t)"/><circle class="kern" cx="13" cy="13" r="13"/></svg>
+  <div class="tasten" id="fragen">
+    <a class="knopf" href="kontakt.html?thema=test" data-seite="test" data-t="testplatz">Testplatz anfragen</a>
+    <p class="notiz" data-t="brauchst">Du brauchst ein Android-Handy mit Google Play und ein Google-Konto. Der Test ist für Erwachsene ab 18. In der App kannst du ohne Kairolo-Konto loslegen, dann bleiben deine Einträge auf deinem Gerät.</p>
+  </div>
+</div></section>
+
+</main>
+
+<footer class="fuss"><div class="huelle">
+  <span>Kairolo</span>
+  <a href="kontakt.html" data-seite="hilfe" data-t="hilfe">Hilfe</a>
+  <a href="datenschutz.html" data-seite="datenschutz" data-t="datenschutz">Datenschutz</a>
+  <a href="konto-loeschen.html" data-seite="loeschen" data-t="loeschen">Konto löschen</a>
+  <a href="nutzungsbedingungen.html" data-seite="bedingungen" data-t="bedingungen">Nutzungsbedingungen</a>
+  <a href="impressum.html" data-seite="impressum" data-t="impressum">Impressum</a>
+</div></footer>
+</body>
+</html>
